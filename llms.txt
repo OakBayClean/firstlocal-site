@@ -7,4 +7,6 @@ Run by Vic and Jen Westcott, who built Oak Bay Clean in Victoria, BC to $3M in f
 ## Pages
 - [First Local Club](https://firstlocal.club/): How membership works, pricing and how to join.
 - [AI search guide](https://firstlocal.club/ai-search-guide.html): How to get your business recommended by ChatGPT, Google AI and the others.
+- [Blog](https://firstlocal.club/blog/): How local businesses get found on AI search, with real tracked numbers.
+- [How to get found on AI search](https://firstlocal.club/blog/how-to-get-found-on-ai-search/): What we did for Oak Bay Clean, Peterborough Clean and Moncton Clean, and how often AI names each one now.
 - [Terms of Service and Refund Policy](https://firstlocal.club/terms.html)
