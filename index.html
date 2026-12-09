@@ -302,7 +302,7 @@ section .rules{margin:0 auto}
   if(!ref){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Date.now()-s.t<DAYS*864e5)ref=s.ref;}catch(e){}}
   if(!ref)return;
   /* Partners with their own Stripe payment link (subscription metadata partner=<name>) */
-  var LINKS={nakita:'https://buy.stripe.com/fZu6oI2cQeql8ngeIcfbq06',kevin:'https://buy.stripe.com/28EdRa6t64PLcDwarWfbq07',alex:'https://buy.stripe.com/5kQfZi4kY6XT4708jOfbq08'};
+  var LINKS={nakita:'https://buy.stripe.com/14AaEY04I6XTcDw7fKfbq09',kevin:'https://buy.stripe.com/3cI8wQ9Fi9611YSfMgfbq0a',alex:'https://buy.stripe.com/bJe5kEg3Ggytavo0Rmfbq0b'};
   document.querySelectorAll('a[href*="buy.stripe.com/00w5kE7xadmhdHA1Vqfbq04"]').forEach(function(a){try{var u=new URL(LINKS[ref]||a.href);u.searchParams.set('client_reference_id',ref);a.href=u.toString();}catch(e){}});
 })();
 </script>
