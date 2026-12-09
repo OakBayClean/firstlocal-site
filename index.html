@@ -294,5 +294,15 @@ section .rules{margin:0 auto}
 <p>First Local Club and AI Search Visibility are run by Elgin Road Productions Ltd., Victoria, British Columbia, Canada.</p>
 <p><a href="terms.html">Terms of Service</a><a href="terms.html#refunds">Refund Policy</a><a href="mailto:victoria@elginroad.com">victoria@elginroad.com</a></p>
 </div></footer>
+<script>
+/* Referral links: firstlocal.club/?ref=nakita. Saves the partner name for 90 days and adds it to the Stripe checkout as client_reference_id. */
+(function(){
+  var KEY='flc_ref', DAYS=90, ref=null;
+  try{var q=new URLSearchParams(location.search).get('ref'); if(q&&/^[A-Za-z0-9_-]{1,50}$/.test(q)){ref=q.toLowerCase();localStorage.setItem(KEY,JSON.stringify({ref:ref,t:Date.now()}));if(window.gtag)gtag('event','referral_visit',{partner:ref});}}catch(e){}
+  if(!ref){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Date.now()-s.t<DAYS*864e5)ref=s.ref;}catch(e){}}
+  if(!ref)return;
+  document.querySelectorAll('a[href*="buy.stripe.com"]').forEach(function(a){try{var u=new URL(a.href);u.searchParams.set('client_reference_id',ref);a.href=u.toString();}catch(e){}});
+})();
+</script>
 </body>
 </html>
