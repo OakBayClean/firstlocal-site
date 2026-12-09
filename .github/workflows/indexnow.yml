@@ -1,0 +1,26 @@
+name: IndexNow ping
+
+# After each push to main, wait for GitHub Pages to finish deploying,
+# then send every URL in sitemap.xml to IndexNow (Bing, Yandex, Seznam, Naver).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages deploy
+        run: sleep 120
+      - name: Submit sitemap URLs to IndexNow
+        env:
+          KEY: a6f65a77a9bda049253f764b0918fd16
+        run: |
+          urls=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          body=$(python3 -c "import json,os;print(json.dumps({'host':'firstlocal.club','key':os.environ['KEY'],'keyLocation':'https://firstlocal.club/'+os.environ['KEY']+'.txt','urlList':json.loads('''$urls''')}))")
+          echo "$body"
+          code=$(curl -s -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow response: $code"; cat resp.txt
+          case "$code" in 200|202) exit 0;; *) exit 1;; esac
