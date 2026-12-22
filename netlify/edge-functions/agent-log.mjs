@@ -3,7 +3,7 @@
 // The key lives in the Netlify environment variable CHATFEATURED_INGEST_KEY, never in this repo.
 // ChatFeatured keeps only AI agent traffic and drops everything else.
 const STATIC = /\.(css|js|mjs|map|png|jpe?g|gif|webp|avif|svg|ico|woff2?|ttf|otf|mp4|webm|mp3|pdf|zip|xml|txt|json)$/i;
-const AGENT = /bot|crawl|spider|slurp|gpt|chatgpt|oai-|claude|anthropic|perplexity|google-extended|googleother|bingpreview|bytespider|ccbot|amazonbot|applebot|meta-external|facebookexternalhit|diffbot|cohere|youbot|duckassist|mistral|ai2bot|timpibot|petalbot|phind|kagi/i;
+const AGENT = /bot|crawl|spider|slurp|gpt|chatgpt|oai-|claude|anthropic|perplexity|google-extended|googleother|bingpreview|bytespider|ccbot|amazonbot|applebot|meta-external|facebookexternalhit|diffbot|cohere|youbot|duckassist|mistral|ai2bot|timpibot|petalbot|phind|kagi|chatfeatured/i; // chatfeatured = their connection test
 
 export default async (req, context) => {
   const res = await context.next();
