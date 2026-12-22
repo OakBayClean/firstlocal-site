@@ -1,0 +1,4 @@
+# First Local Club: static site, no build step. Publishes the repo root.
+# netlify/edge-functions/agent-log.mjs reports AI crawler visits.
+[build]
+  publish = "."
