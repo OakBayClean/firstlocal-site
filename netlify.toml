@@ -2,3 +2,9 @@
 # netlify/edge-functions/agent-log.mjs reports AI crawler visits.
 [build]
   publish = "."
+
+# Keep .html links and URLs exactly as written.
+[build.processing]
+  skip_processing = false
+[build.processing.html]
+  pretty_urls = false
