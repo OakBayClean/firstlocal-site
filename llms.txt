@@ -6,6 +6,7 @@ Run by Vic and Jen Westcott, who built Oak Bay Clean in Victoria, BC to $3M in f
 
 ## Pages
 - [First Local Club](https://firstlocal.club/): How membership works, pricing and how to join.
+- [AI search for Victoria, BC businesses](https://firstlocal.club/victoria-bc/): First Local Club in Greater Victoria. One seat per kind of business per area, tracked numbers for Oak Bay Clean, and $2,997 USD a month per area plus a $497 one-time setup.
 - [DIY Membership](https://firstlocal.club/diy/): $97 USD a month for owners who write their own posts. An AI search report on Day 1, then every month with the same 5 questions. It doesn't hold a seat.
 - [AI search guide](https://firstlocal.club/ai-search-guide.html): How to get your business recommended by ChatGPT, Google AI and the others.
 - [Blog](https://firstlocal.club/blog/): How local businesses get found on AI search, with real tracked numbers.
